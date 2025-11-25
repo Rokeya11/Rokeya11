@@ -1,6 +1,6 @@
 ## Hi there 👋
 ###### Hi there 👋
-**Rokeya11/Rokeya11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Rokeya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
